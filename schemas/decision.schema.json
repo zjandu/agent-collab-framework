@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/agent-collab/decision.schema.json",
+  "title": "Decision",
+  "type": "object",
+  "required": ["id", "work_item", "reviewer", "decision", "reason", "evidence_checked", "next_owner", "next_action"],
+  "properties": {
+    "id": { "type": "string" },
+    "work_item": { "type": "string" },
+    "reviewer": { "type": "string" },
+    "decision": { "enum": ["pass", "reject", "rework"] },
+    "reason": { "type": "string" },
+    "evidence_checked": { "type": "array", "items": { "type": "string" } },
+    "next_owner": { "type": "string" },
+    "next_action": { "type": "string" }
+  }
+}

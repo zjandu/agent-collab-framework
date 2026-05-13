@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/agent-collab/receipt.schema.json",
+  "title": "Receipt",
+  "type": "object",
+  "required": ["id", "work_item", "agent", "type", "summary", "changed_scope", "evidence", "risks", "next"],
+  "properties": {
+    "id": { "type": "string" },
+    "work_item": { "type": "string" },
+    "agent": { "type": "string" },
+    "type": { "enum": ["accepted", "progress", "blocked", "ready_for_review", "completed"] },
+    "summary": { "type": "string" },
+    "changed_scope": { "type": "array", "items": { "type": "string" } },
+    "checks_run": { "type": "array", "items": { "type": "string" } },
+    "evidence": { "type": "array", "items": { "type": "string" } },
+    "risks": { "type": "string" },
+    "next": { "type": "string" }
+  }
+}

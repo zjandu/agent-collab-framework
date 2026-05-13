@@ -1,0 +1,10 @@
+id: R-0001
+work_item: T-0001
+agent: agent-name
+type: accepted
+summary: Short factual summary of what happened.
+changed_scope: []
+checks_run: []
+evidence: []
+risks: none
+next: Next action or next owner.

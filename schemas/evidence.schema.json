@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/agent-collab/evidence.schema.json",
+  "title": "Evidence",
+  "type": "object",
+  "required": ["id", "work_item", "kind", "level", "path_or_command", "result", "created_by", "created_at"],
+  "properties": {
+    "id": { "type": "string" },
+    "work_item": { "type": "string" },
+    "kind": { "enum": ["test", "log", "diff", "artifact", "screenshot", "reproduction", "manual_check"] },
+    "level": { "enum": ["E0", "E1", "E2", "E3", "E4"] },
+    "path_or_command": { "type": "string" },
+    "result": { "type": "string" },
+    "created_by": { "type": "string" },
+    "created_at": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

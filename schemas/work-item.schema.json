@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/agent-collab/work-item.schema.json",
+  "title": "Work Item",
+  "type": "object",
+  "required": ["id", "type", "title", "owner", "status", "goal", "scope", "done_criteria"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "enum": ["task", "bug", "review", "investigation", "follow-up"] },
+    "title": { "type": "string" },
+    "owner": { "type": "string" },
+    "status": {
+      "enum": [
+        "draft",
+        "ready",
+        "assigned",
+        "accepted",
+        "in_progress",
+        "blocked",
+        "ready_for_review",
+        "reviewing",
+        "accepted_done",
+        "rejected",
+        "rework_required",
+        "closed"
+      ]
+    },
+    "goal": { "type": "string" },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "write": { "type": "array", "items": { "type": "string" } },
+        "read": { "type": "array", "items": { "type": "string" } },
+        "forbidden": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "done_criteria": { "type": "array", "items": { "type": "string" } },
+    "risk_level": { "enum": ["low", "medium", "high"] },
+    "review_required": { "type": "boolean" },
+    "related_items": { "type": "array", "items": { "type": "string" } }
+  }
+}

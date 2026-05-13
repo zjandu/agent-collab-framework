@@ -1,0 +1,18 @@
+id: T-0001
+type: task
+title: Short task title
+owner: agent-name
+status: assigned
+goal: What should be achieved.
+scope:
+  write:
+    - path/or/module/**
+  read:
+    - related/path/**
+  forbidden:
+    - sensitive/path/**
+done_criteria:
+  - Clear, testable completion criterion.
+risk_level: low
+review_required: false
+related_items: []

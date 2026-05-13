@@ -1,0 +1,9 @@
+time: 2026-01-01T00:00:00Z
+actor: agent-name
+event: status_changed
+work_item: T-0001
+from_status: assigned
+to_status: accepted
+summary: Short event summary.
+refs:
+  - R-0001

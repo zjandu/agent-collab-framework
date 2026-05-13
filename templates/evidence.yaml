@@ -1,0 +1,9 @@
+id: E-0001
+work_item: T-0001
+kind: test
+level: E2
+path_or_command: command or path
+result: Result summary
+created_by: agent-name
+created_at: 2026-01-01T00:00:00Z
+notes: Optional notes
